@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "No build/deploy command found in the available project files",
+    "No deployment target environment or credential acquisition method documented",
+    "No build verify and rollback commands documented",
+    "No IT command found in the available project files",
+    "No IT success criteria documented"
+  ]
+}
